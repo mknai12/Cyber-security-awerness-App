@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Fraud Awareness",
+  "description": "An educational application providing awareness and prevention tips against cyber fraud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
